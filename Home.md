@@ -3,5 +3,12 @@
 Our services
 - Jigsaw puzzle
 - Blank
+
+
+#### [worksheet](https://worksheets.theteacherscorner.net)
 - cross word
-- [worksheet](https://worksheets.theteacherscorner.net)
+- word scramble
+- blank
+- match up
+- maze...
+- mathmathic
